@@ -1,5 +1,7 @@
 # field-manual
 
+> **Deprecated and archived.** This repository is no longer maintained and is kept read-only as a record. The code still works — it's a single self-contained HTML file with no dependencies — so feel free to copy it. Just don't expect updates, and file issues nowhere.
+
 **A single HTML file that is your UI for your coding agent.**
 
 `field-manual` is a Claude Code skill that turns any project into an interactive *field manual*: researched decisions up top, an owner-badged task board below, and a sync loop that lets you and your agent share state through one file — no server, no database, no extension.
